@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//mnt/c/Users/ASUS/StudioProjects/**)",
+      "Bash(dart run *)",
+      "Bash(flutter pub *)"
+    ]
+  }
+}
